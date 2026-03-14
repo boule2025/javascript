@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+.container {
+  width: 380px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+h2 {
+  text-align: center;
+}
+input {
+  width: 95%;
+  padding: 8px;
+  margin: 10px 0px 5px 0px;
+}
+button {
+  width: 100%;
+  padding: 10px;
+  margin: 15px auto;
+  cursor: pointer;
+}

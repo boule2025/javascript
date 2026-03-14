@@ -1,0 +1,33 @@
+Javascript
+
+ECMAScript (ES)
+
+Scripting language: ngôn ngữ kịch bản => Programming language
+
+Hypertext Markup language: ngôn ngữ đánh dấu
+
+---------
+CSS:
+	+ Inline CSS
+	+ Internal CSS
+	+ External CSS
+
+JS:
+	+ Internal JS: viết code JS ở trong file .html
+	+ External JS: tạo ra .js để viết JS và nhúng file .js vào trong .html
+
+-----
+Built in function: hàm được xây dựng sẵn bởi JS
+
+
+event listener: thằng chuyên đi lắng nghe sự kiện (nhiều chuyện)
+
+
+
+
+
+
+
+
+
+
